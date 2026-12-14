@@ -38,12 +38,17 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _DepthDistance: 1.5
+    - _FoamAmount: 0.4
+    - _FoamCutoff: 0.5
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _WaveFoamCutoff: 0.75
+    - _WaveFoamCutoff: 0.7
     - _WaveHeight: 0.8
     - _WaveSpeed: 0.5
-    m_Colors: []
+    m_Colors:
+    - _DeepColor: {r: 0.11792446, g: 0.42973536, b: 1, a: 1}
+    - _ShallowColor: {r: 0.7028302, g: 0.9091362, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &1485750690936976586
